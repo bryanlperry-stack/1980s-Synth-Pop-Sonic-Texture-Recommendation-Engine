@@ -1,2 +1,2 @@
 # 1980s-Synth-Pop-Sonic-Texture-Recommendation-Engine
-Recommendation engine created by myself, which recommends songs based on defined sonic textures and defined genres. Listeners often use vibe-based searches, so it is important for an LLM to be able to use semantic-based parsing, and associate these semantics with appropriate sonic attributes. For this repository, I will focus on 1980s Synth-Pop. 
+A recommendation engine created by myself, which recommends songs based on defined sonic textures and defined genres. Listeners often use vibe-based searches, so it is important for an LLM to be able to use semantic-based parsing, and associate these semantics with appropriate sonic attributes. For this repository, I will focus on 1980s Synth-Pop. 
